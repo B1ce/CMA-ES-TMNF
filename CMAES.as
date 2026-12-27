@@ -25,7 +25,7 @@ PluginInfo@ GetPluginInfo()
 {
     PluginInfo info;
     info.Name = "CMA-ES";
-    info.Author = "Richard & Claude";
+    info.Author = "Claude";
     info.Version = "1.0";
     info.Description = "Optimises runs with CMA-ES: changes the whole steering line at once and learns what works";
     return info;
